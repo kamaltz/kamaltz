@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101C46,55:2454EB,100:08B9CA&height=212&section=header&text=Dena%20Kamal%20D.&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-stack%20Developer%20%20%2F%20%20UI%20Designer&descSize=24&descAlignY=59" alt="Dena Kamal D. — Full-stack Developer / UI Designer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101C46,55:2454EB,100:08B9CA&height=212&section=header&text=Dena%20Kamal%20D.&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%20%2F%20%20UI%20Designer&descSize=24&descAlignY=59" alt="Dena Kamal D. — Full Stack Developer / UI Designer" />
   <br />
   <a href="https://dnaproject.id/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1600&color=3984EE&center=true&vCenter=true&width=455&height=45&lines=I+design+interfaces+in+Figma.;I+build+web+apps+with+Next.js.;I+build+mobile+apps+with+React+Native." alt="UI design in Figma · Web apps with Next.js · Mobile apps with React Native" /></a>
   <br /><br />
@@ -11,9 +11,9 @@
 
 ## Hi, I’m Dena Kamal 👋
 
-I’m a full-stack developer and UI designer based in Indonesia. I started out working with computer networks and graphic design. Today, I use both perspectives to think through what people see on screen and what the system needs to do behind it.
+I’m a Full Stack developer and UI designer based in Indonesia. I started out working with computer networks and graphic design. Today, I use both perspectives to think through what people see on screen and what the system needs to do behind it.
 
-## 01 &nbsp; / &nbsp; Project notebook
+## 01 &nbsp; / &nbsp; Project Notebook
 
 Open a project to see a design decision and the code behind it.
 
@@ -24,18 +24,7 @@ Open a project to see a design decision and the code behind it.
 
 I designed the booking flow to hold a time slot temporarily. The app confirms the appointment once payment is verified. I tested this flow with Midtrans Sandbox.
 
-`React Native` `Expo` `TypeScript` &nbsp; [Explore the app ↗](https://github.com/kamaltz/urbarber)
-
-</details>
-
-<details>
-<summary>🏛️ &nbsp; <strong>PPID Garut</strong> &nbsp; · &nbsp; Public information portal</summary>
-
-**Who can edit an article?**
-
-I worked with Diskominfo Garut on a portal prototype. I implemented sign-in and role-based access so the dashboard gives staff the editing permissions assigned to their role.
-
-`Next.js` `PostgreSQL` `Prisma` &nbsp; [Explore the portal ↗](https://github.com/kamaltz/ppid-master)
+`React Native` `Expo` `TypeScript` &nbsp;
 
 </details>
 
@@ -46,11 +35,11 @@ I worked with Diskominfo Garut on a portal prototype. I implemented sign-in and 
 
 I built a bilingual résumé with a dedicated print layout. The same site hosts my portfolio and service catalog, which I can update from a dashboard.
 
-`Next.js` `TypeScript` `Cloudflare Workers` &nbsp; [View source ↗](https://github.com/kamaltz/dna-project) · [Visit site ↗](https://dnaproject.id/)
+`Next.js` `TypeScript` `Cloudflare Workers` &nbsp; [Visit site ↗](https://dnaproject.id/)
 
 </details>
 
-## 02 &nbsp; / &nbsp; My toolkit
+## 02 &nbsp; / &nbsp; My Toolkit
 
 **Web & mobile** &nbsp; · &nbsp; React Native · Expo
 
@@ -70,7 +59,7 @@ I built a bilingual résumé with a dedicated print layout. The same site hosts 
 
 ## 03 &nbsp; / &nbsp; Beyond the code
 
-I joined Dicoding’s first **Community Builder** cohort in 2025. I enjoy learning through discussion, especially when someone sees a different way to solve a design problem.
+I enjoy learning through discussion, especially when someone sees a different way to solve a problem.
 
 <details>
 <summary>📚 &nbsp; What I enjoy away from work</summary>
