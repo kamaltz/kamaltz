@@ -1,78 +1,38 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=210&section=header&text=DENA+KAMAL&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Generalist%20%7C%20Developer%20%7C%20Designer&descAlignY=60&descSize=18" alt="Dena Kamal — IT Generalist, Developer, Designer" width="100%" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Turning+ideas+into+useful+digital+experiences;Analyze+%E2%80%A2+Design+%E2%80%A2+Build+%E2%80%A2+Repeat;Welcome+to+my+corner+of+GitHub+%F0%9F%91%8B" alt="Animated intro: analyze, design, build, repeat" />
-  </a>
-
-  <br />
-  <a href="https://github.com/kamaltz"><img src="https://komarev.com/ghpvc/?username=kamaltz&style=for-the-badge&color=2563eb&label=VISITORS" alt="Profile visitors" /></a>
-  <a href="https://github.com/kamaltz?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0f172a?style=for-the-badge&logo=github" alt="Explore my repositories" /></a>
-  <a href="mailto:camvr35@gmail.com"><img src="https://img.shields.io/badge/Contact-Say%20Hello-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email" /></a>
+  <h1>Dena Kamal D.</h1>
+  <p><strong>Full-stack Developer · UI Designer</strong></p>
+  <p>
+    <a href="https://dnaproject.id/">Portfolio</a> ·
+    <a href="https://dnaproject.id/resume?lang=en">Résumé (EN)</a> ·
+    <a href="https://dnaproject.id/resume?lang=id">Résumé (ID)</a> ·
+    <a href="https://www.linkedin.com/in/dena-kamal/">LinkedIn</a> ·
+    <a href="mailto:contact@dnaproject.id">Email</a>
+  </p>
 </div>
 
-<br />
+## Hi, I’m Kamal 👋
 
-<div align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-toolbox">Toolbox</a> •
-  <a href="#-github-dashboard">GitHub dashboard</a> •
-  <a href="#-lets-connect">Connect</a>
-</div>
+I’m a full-stack developer and UI designer based in Indonesia. My path into development started with computer networks and graphic design. I still draw on both when I build web and mobile apps.
 
----
+One question I like to ask is **what happens while someone is waiting?** In URBarber, a customer needs time to pay without losing their appointment. I built a temporary hold on the selected time slot and tested how the app confirms the booking once payment is verified.
 
-## 👨‍💻 About Me
+## Projects to explore
 
-Hi, I'm Kamal — an IT Analyst and freelancer from Indonesia. I enjoy combining analytical thinking with visual design to shape useful, thoughtful digital experiences. I also work part-time as a web designer.
+| Project | What I worked on |
+| --- | --- |
+| [URBarber](https://github.com/kamaltz/urbarber) | Designed and built a barbershop booking app with React Native and Expo. Tested the reservation flow using Midtrans Sandbox. |
+| [PPID Garut](https://github.com/kamaltz/ppid-master) | Worked with Diskominfo Garut on a public information portal prototype. Implemented sign-in and role-based permissions so staff could manage articles through a dashboard. |
+| [DNA Projects](https://github.com/kamaltz/dna-project) | Built my portfolio with Next.js and TypeScript, including a service catalog, a dashboard for editing portfolio entries, and a bilingual résumé with a print layout. |
 
-🌏 **Based in:** Indonesia &nbsp; · &nbsp; 🧠 **Focus:** IT Analysis &nbsp; · &nbsp; 🎨 **Also:** Web design
+## Tools I use
 
-> Curious by nature, practical by design. Always happy to meet people who enjoy making good things for the web.
+- **Web & mobile** — TypeScript, JavaScript, React, Next.js, React Native, Expo, WordPress
+- **Backend & data** — Node.js, Laravel, REST APIs, PostgreSQL, Prisma
+- **Design** — Figma for interface prototypes, Photoshop and CorelDRAW for visual assets
+- **Delivery** — Git, GitHub, Docker, Vercel, Cloudflare Workers
 
-## 🧰 Toolbox
+## Beyond the code
 
-<details open>
-  <summary><b>Web development</b></summary>
-  <br />
-  <img src="https://skillicons.dev/icons?i=html,css,sass,bootstrap,javascript,react,nextjs,laravel" alt="HTML, CSS, Sass, Bootstrap, JavaScript, React, Next.js, Laravel" />
-</details>
+I took part in Dicoding’s first Community Builder cohort in 2025. I enjoy discussing what I’m learning with others, especially how design decisions influence the way people use software. In my free time, I like reading, watching films, playing video games, and playing badminton.
 
-<details>
-  <summary><b>Apps, systems & design</b></summary>
-  <br />
-  <img src="https://skillicons.dev/icons?i=flutter,cpp,linux,docker,kubernetes,figma,photoshop,vscode" alt="Flutter, C++, Linux, Docker, Kubernetes, Figma, Photoshop, VS Code" />
-</details>
-
-## 📊 GitHub Dashboard
-
-<div align="center">
-  <a href="https://github.com/kamaltz">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=kamaltz&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  </a>
-  <a href="https://github.com/kamaltz">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamaltz&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=kamaltz&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-  </a>
-</div>
-
-## 🤝 Let's Connect
-
-Have an idea, a project, or just want to say hello? Pick your favorite:
-
-<div align="center">
-  <a href="mailto:camvr35@gmail.com"><img src="https://img.shields.io/badge/Email-Start%20a%20conversation-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kamal" /></a>
-  <a href="https://t.me/kamaltz16"><img src="https://img.shields.io/badge/Telegram-Message%20me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Message Kamal on Telegram" /></a>
-  </div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=100&section=footer" alt="Decorative footer wave" width="100%" />
-  <sub>Thanks for visiting — explore a project, leave a star, or drop me a message ✨</sub>
-</div>
+Want to talk about a project? [Write to me at contact@dnaproject.id](mailto:contact@dnaproject.id).
